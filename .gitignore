@@ -218,6 +218,8 @@ __marimo__/
 .streamlit/secrets.toml
 
 # other´
-data\processed\diabetic_data_processed.csv
-data\raw\diabetic_data.csv
-data\raw\IDS_mapping.csv
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.parquet
