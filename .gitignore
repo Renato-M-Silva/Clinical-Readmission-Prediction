@@ -220,7 +220,7 @@ __marimo__/
 # other´
 data/raw/
 data/processed/
-"models/"
+models/
 *.csv
 *.zip
 *.parquet
