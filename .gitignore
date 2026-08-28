@@ -224,3 +224,6 @@ models/
 *.csv
 *.zip
 *.parquet
+
+# Ignore Power BI files
+*.pbix

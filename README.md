@@ -124,6 +124,14 @@ These files feed the **Model Explainability** and **Patient Explorer** pages in 
 - **Technical Documentation** — full project description  
 - **About This Dashboard** — purpose & authorship  
 
+## 📥 Download do Dashboard (Power BI)
+
+O arquivo completo do dashboard (.pbix) está disponível para download:
+
+🔗 **Download Power BI Dashboard (.pbix)**  
+https://1drv.ms/u/c/922494d5394bc193/IQADrIDpgv0xQIICjXCLnd5qAYAMDP63JKSTtsYv9NGBFh8?e=cQtP4D
+
+
 ---
 
 ## 🗂 Repository Structure
